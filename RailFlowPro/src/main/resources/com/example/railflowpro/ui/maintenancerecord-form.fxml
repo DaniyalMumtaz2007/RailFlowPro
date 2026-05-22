@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="15.0"  stylesheets="@../styles.css" alignment="CENTER" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.railflowpro.controllers.dialogs.MaintenanceRecordFormController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <children>
+        <GridPane vgap="10" hgap="10">
+            <Label text="Train Serial Number:" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+            <ComboBox fx:id="cbSerialNumber" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+            <Label text="Date (YYYY-MM-DD):" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+            <TextField fx:id="txtDate" promptText="2024-05-01" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+            <Label text="Duration (Hours):" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+            <TextField fx:id="txtDuration" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+            <Label text="Total Cost:" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+            <TextField fx:id="txtCost" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        </GridPane>
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Save" onAction="#handleSave" prefWidth="80"/>
+            <Button text="Cancel" onAction="#handleCancel" prefWidth="80"/>
+        </HBox>
+    </children>
+</VBox>

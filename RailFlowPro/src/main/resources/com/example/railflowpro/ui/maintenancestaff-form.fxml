@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.MaintenanceStaffFormController">
+    <TextField fx:id="txtName" promptText="Name" />
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <ComboBox fx:id="cbSpec" promptText="Specialization" />
+    <ComboBox fx:id="cbCert" promptText="Certification Level" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>

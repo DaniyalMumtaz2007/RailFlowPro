@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.railflowpro.controllers.DutyAssignmentController">
+    <children>
+        <TableView fx:id="dutyTable" AnchorPane.bottomAnchor="80.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+            <columns>
+                <TableColumn fx:id="colDriver" prefWidth="150.0" text="Driver" />
+                <TableColumn fx:id="colRoute" prefWidth="250.0" text="Route (Origin -> Dest)" />
+                <TableColumn fx:id="colTime" prefWidth="180.0" text="Schedule Time" />
+                <TableColumn fx:id="colTrain" prefWidth="120.0" text="Train Serial" />
+                <TableColumn fx:id="colShift" prefWidth="120.0" text="Shift Type" />
+            </columns>
+            <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY" /></columnResizePolicy>
+        </TableView>
+        <HBox alignment="CENTER" layoutY="520.0" prefHeight="80.0" prefWidth="900.0" spacing="30.0" AnchorPane.bottomAnchor="0.0">
+            <children>
+                <Button onAction="#handleAdd" text="Assign New Duty" />
+                <Button onAction="#handleUpdate" text="Modify Assignment" />
+                <Button onAction="#handleRemove" text="Delete Assignment" />
+            </children>
+        </HBox>
+    </children>
+</AnchorPane>

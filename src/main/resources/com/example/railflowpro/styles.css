@@ -1,0 +1,101 @@
+/* Global Settings */
+.root {
+    -fx-font-family: "Poppins", "Segoe UI", sans-serif;
+    -fx-background-color: #f0f2f5;
+}
+
+/* Sidebar with a modern Gradient */
+.sidebar {
+    -fx-background-color: linear-gradient(to bottom, #1e3799, #0c2461);
+    -fx-padding: 30;
+    -fx-spacing: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 0);
+}
+
+/* The Big, Popping Buttons */
+.button {
+    -fx-background-color: linear-gradient(to right, #4a69bd, #1e3799);
+    -fx-text-fill: white;
+    -fx-background-radius: 25; /* Curvy corners */
+    -fx-padding: 12 30;         /* Bigger size */
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-transition-duration: 0.3s;
+    -fx-effect: dropshadow(one-pass-box, rgba(0,0,0,0.1), 5, 0, 2, 2);
+}
+
+/* Dynamic Hover Effect */
+.button:hover {
+    -fx-background-color: linear-gradient(to right, #1abc9c, #16a085);
+    -fx-translate-y: -2; /* Button "pops" up slightly */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 15, 0, 0, 5);
+}
+
+.button:pressed {
+    -fx-translate-y: 1; /* Button depresses when clicked */
+}
+
+/* Modern TableView */
+.table-view {
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-border-color: #dcdde1;
+    -fx-padding: 10;
+    -fx-background-color: white;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent #dcdde1 transparent;
+    -fx-text-fill: #2f3640;
+    -fx-font-size: 14px;
+}
+
+/* Curvy Search Bar */
+.text-field {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #dcdde1;
+    -fx-padding: 10 20;
+    -fx-background-color: white;
+}
+
+.text-field:focused {
+    -fx-border-color: #4a69bd;
+    -fx-border-width: 2;
+}
+/* Form Labels - clean and professional */
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #34495e;
+    -fx-font-weight: bold;
+}
+
+/* ComboBoxes - making them match the curvy text fields */
+.combo-box {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #dcdde1;
+    -fx-background-color: white;
+    -fx-padding: 5;
+}
+
+.combo-box:focused {
+    -fx-border-color: #4a69bd;
+}
+
+/* DatePicker - keeping the consistency */
+.date-picker {
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+}
+
+.date-picker > .text-field {
+    -fx-background-radius: 20 0 0 20; /* Left side curvy */
+}
+
+/* Modal Window Background */
+.vbox {
+    -fx-background-color: #f0f2f5;
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" stylesheets="@../styles.css" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.SpecializationFormController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <TextField fx:id="txtName" promptText="Specialization Name" />
+    <ComboBox fx:id="cbGrade" promptText="Salary Grade" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>

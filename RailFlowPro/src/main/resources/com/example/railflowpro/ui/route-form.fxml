@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" stylesheets="@../styles.css" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.RouteFormController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <ComboBox fx:id="cbOrigin" promptText="Origin Station" />
+    <ComboBox fx:id="cbDest" promptText="Destination Station" />
+    <TextField fx:id="txtDistance" promptText="Distance" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>

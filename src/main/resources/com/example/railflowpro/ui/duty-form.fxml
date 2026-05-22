@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.DutyFormController">
+    <ComboBox fx:id="cbSchedule" promptText="Schedule" />
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <ComboBox fx:id="cbDriver" promptText="Driver" />
+    <ComboBox fx:id="cbShift" promptText="Shift Type" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>

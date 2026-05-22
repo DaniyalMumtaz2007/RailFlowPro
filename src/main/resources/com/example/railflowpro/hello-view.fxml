@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane stylesheets="@styles.css" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1280.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.railflowpro.HelloController">
+   <left>
+      <VBox prefHeight="720.0" prefWidth="280.0" BorderPane.alignment="CENTER">
+         <children>
+            <ScrollPane fitToWidth="true" prefHeight="720.0" prefWidth="287.0">
+               <content>
+                  <VBox alignment="TOP_CENTER" prefHeight="719.0" prefWidth="261.0" spacing="30.0">
+                     <children>
+                        <Button mnemonicParsing="false" onAction="#onDriversClick" text="Drivers" />
+                        <Button layoutX="77.0" layoutY="40.0" mnemonicParsing="false" onAction="#onTrainModelsClick" text="Train Models" />
+                        <Button layoutX="77.0" layoutY="95.0" mnemonicParsing="false" onAction="#onTrainUnitsClick" text="Train Units" />
+                        <Button layoutX="77.0" layoutY="150.0" mnemonicParsing="false" onAction="#onSchedulesClick" text="Schedules" />
+                        <Button layoutX="77.0" layoutY="205.0" mnemonicParsing="false" onAction="#onRoutesClick" text="Routes" />
+                        <Button layoutX="77.0" layoutY="260.0" mnemonicParsing="false" onAction="#onStationsClick" text="Stations" />
+                        <Button layoutX="77.0" layoutY="315.0" mnemonicParsing="false" onAction="#onMaintenanceRecordsClick" text="Maintenance Records" />
+                        <Button layoutX="77.0" layoutY="370.0" mnemonicParsing="false" onAction="#onMaintenanceStaffClick" text="Maintenance Staff" />
+                        <Button layoutX="77.0" layoutY="425.0" mnemonicParsing="false" onAction="#onDutyAssignmentsClick" text="Duty Assignments" />
+                        <Button layoutX="77.0" layoutY="425.0" mnemonicParsing="false" onAction="#onMaintenanceTeamClick" text="Maintanence Team" />
+                        <Button layoutX="77.0" layoutY="425.0" mnemonicParsing="false" onAction="#onSpecializationsClick" text="Specialization" />
+                     </children>
+                     <padding>
+                        <Insets bottom="10.0" left="10.0" right="10.0" top="30.0" />
+                     </padding>
+                  </VBox>
+               </content>
+            </ScrollPane>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane fx:id="contentArea" prefHeight="720.0" prefWidth="1000.0" BorderPane.alignment="CENTER" />
+   </center>
+</BorderPane>

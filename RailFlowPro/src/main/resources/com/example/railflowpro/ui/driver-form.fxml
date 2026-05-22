@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" stylesheets="@../styles.css" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.DriverFormController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <TextField fx:id="txtName" promptText="Name" />
+    <TextField fx:id="txtLicense" promptText="License Number" />
+    <ComboBox fx:id="cbMedical" promptText="Medical Status" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>

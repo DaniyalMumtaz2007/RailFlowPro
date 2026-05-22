@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<VBox spacing="10" xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.railflowpro.controllers.dialogs.TrainModelFormController">
+    <TextField fx:id="txtId" promptText="Model ID" />
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <TextField fx:id="txtManuf" promptText="Manufacturer" />
+    <ComboBox fx:id="cbEngine" promptText="Engine Type" />
+    <TextField fx:id="txtFuel" promptText="Fuel Capacity" />
+    <TextField fx:id="txtSpeed" promptText="Max Speed" />
+    <Button text="Save" onAction="#handleSave" />
+</VBox>
